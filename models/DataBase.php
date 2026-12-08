@@ -1,6 +1,7 @@
 <?php
     class DataBase{
         #  Conexion Azure
+        // Comentario prueba 
         public static function connection(){
             $hostname = "proyectoin.mysql.database.azure.com";
             $port = "3306";
